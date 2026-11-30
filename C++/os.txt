@@ -1,0 +1,77 @@
+# Concatenation
+greeting="Hello, "
+name="World"
+echo "$greeting$name"
+
+# Arithmetic
+num1=5
+num2=10
+sum=$((num1 + num2))
+echo "The sum is $sum"
+
+# Associative array example
+declare -A colors
+colors[apple]="red"
+colors[banana]="yellow"
+colors[grape]="purple"
+unset colors[banana]
+echo ${colors[apple]} # red
+echo ${colors[grape]} # purple
+
+Comparison Operators
+-eq: Equal to
+-ne: Not equal to
+-lt: Less than
+-le: Less than or equal to
+-gt: Greater than
+-ge: Greater than or equal to
+String Comparison Operators
+=: Equal to
+!=: Not equal to
+<: Less than, in ASCII alphabetical order
+>: Greater than, in ASCII alphabetical order
+
+Arithmetic Operators
++: Addition
+-: Subtraction
+*: Multiplication
+/: Division
+%: Modulus (remainder of division)
+**: Exponentiation
+Arithmetic goes inside $(( ))
+
+Logical Operators
+&&: Logical AND
+||: Logical OR
+!: Logical NOT
+
+File Test Operators
+-e: Checks if a file exists
+-d: Checks if a directory exists
+-f: Checks if a file is a regular file
+-s: Checks if a file is not empty
+
+
+# If...elif...else statement
+num=10
+if [ $num -gt 10 ]; then
+  echo "Number is greater than 10"
+elif [ $num -eq 10 ]; then
+  echo "Number is exactly 10"
+else
+  echo "Number is less than 10"
+fi
+
+#Loop:
+for i in 1 2 3 4 5
+do
+echo "Number: $i"
+done
+
+#function:
+add() {
+  local sum=$(($1 + $2))
+  echo $sum
+}
+result=$(add 5 3)
+echo "The sum is $result"
