@@ -1,3 +1,9 @@
+# user theke input
+echo "enter name:"
+read name;
+echo "roll no:"
+read roll;
+
 # Concatenation
 greeting="Hello, "
 name="World"
